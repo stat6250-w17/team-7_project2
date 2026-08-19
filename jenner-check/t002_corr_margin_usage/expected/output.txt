@@ -1,0 +1,21 @@
+          Research Question: Which players Usage Rate had higher correlation with their team winning the game?
+            Rationale: Great players heavily influence the outcome of games and should help their teams win.
+
+   Pearson Correlation Coefficients, N = 16
+          Prob > |r| under H0: Rho=0
+            MarginNum   USGperc
+--------  --------  --------
+MarginNum   1.00000  -0.16915
+              .       0.5312
+USGperc   -0.16915   1.00000
+            0.5312      .
+   Pearson Correlation Coefficients, N = 16
+          Prob > |r| under H0: Rho=0
+            MarginNum   USGperc
+--------  --------  --------
+MarginNum   1.00000  -0.32151
+              .       0.2246
+USGperc   -0.32151   1.00000
+            0.2246      .
+
+As seen in the scatterplots, there is not much correlation between USGperc and Margin of Victory. This runs counter to what I originally believed.

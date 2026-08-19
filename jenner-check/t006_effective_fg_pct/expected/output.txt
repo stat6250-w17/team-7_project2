@@ -1,0 +1,12 @@
+                 Research Question 1: Which player has higher overall Effective Field Goal  percentage?
+                    Rationale: Shooting is a fundamental point of comparison for basketball players.
+
+
+        Player         FGperc
+--------------  -------------
+Lebron James    56.7741935484
+Michael Jordan  52.8205128205
+
+
+Effective Field Goal Percentage is a statistic that adjusts for the fact that  a 3-point field goal is worth more than a 2-point field goal.
+Lebron James is leading this statistic, however, more analysis should be done on overall Field Goal Percentage to make sure that he maintains overall lead in  Field Goals.

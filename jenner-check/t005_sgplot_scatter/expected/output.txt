@@ -1,0 +1,5 @@
+       Research Question: Is there a correlation between time played and points made over throughout the season?
+                                Rationale: This is a different way of slicing the data.
+
+
+Table shows the games with most scores for the 2 players.

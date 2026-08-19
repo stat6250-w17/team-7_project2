@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep_pipeline",
+  "source_file": "STAT6250-01_w17-team-7_project2_data_preparation.sas",
+  "source_blob_sha": "f745e3b5ca31b70f40560c5490ab4ba36a105c32",
+  "source_commit": "f8cf481298a7709ebfcfa06e6a2d79f2aa3e8869",
+  "notes": "Full data-prep pipeline: merges basic+advanced per-game box scores for Michael Jordan (1996-97) and Lebron James (2011-12), vertically appends via PROC APPEND, builds MJ_LJ_analytic_file. PROC HTTP fetch of the four data/*.txt files substituted with 16-row inline excerpts of the same public basketball-reference.com data committed in the repo's own data/ directory; MERGE/APPEND/DATA logic copied unmodified."
+}
