@@ -1,0 +1,11 @@
+                       Which player had the higher average margin of victory during the seasons?
+        Rationale: Both teams had winning records, but we want to see which team was truly dominating opponents.
+
+
+        Player  MarginAvg  NumGames
+--------------  ---------  --------
+Michael Jordan    16.0625        16
+Lebron James       7.9375        16
+
+
+Michael Jordan had the higher margin of victory

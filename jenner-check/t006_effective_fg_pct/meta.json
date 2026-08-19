@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_effective_fg_pct",
+  "source_file": "STAT6250-01_w17-team-7_project2_data_analysis_by_YM.sas",
+  "source_blob_sha": "5966255fedbc03a2b7052735260e297ffde2da39",
+  "source_commit": "f8cf481298a7709ebfcfa06e6a2d79f2aa3e8869",
+  "notes": "PROC SORT + PROC MEANS (building FGP, from data_preparation.sas) followed by PROC PRINT with an ID statement (from data_analysis_by_YM.sas) reporting Effective Field Goal Percentage per player. Data-prep steps inlined with mock data (see t001); both blocks copied unmodified from the originals."
+}

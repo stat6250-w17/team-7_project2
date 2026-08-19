@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_margin_avg",
+  "source_file": "STAT6250-01_w17-team-7_project2_data_analysis_by_EB.sas",
+  "source_blob_sha": "622214df0a4faabaf9c9df41b2eae1ea8ce64916",
+  "source_commit": "f8cf481298a7709ebfcfa06e6a2d79f2aa3e8869",
+  "notes": "PROC MEANS (class Player, output out=) + PROC SORT (descending) + PROC PRINT (noobs) computing and ranking average margin of victory per player. Data-prep steps inlined with mock data (see t001); the MEANS/SORT/PRINT block itself is copied unmodified from the original file."
+}

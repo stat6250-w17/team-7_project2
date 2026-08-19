@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-19T02:00:58Z",
+  "_captured_run_id": "r_1cb136cc2fd843fc8264c095c1d4883e",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: PROC CORR"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable PlusMinus was not found on BASE= file. The variable will not be added to the BASE= file.",
+      "Variable Player has different lengths on BASE and DATA files (BASE 14 DATA 12)."
+    ]
+  }
+}

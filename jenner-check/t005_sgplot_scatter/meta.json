@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sgplot_scatter",
+  "source_file": "STAT6250-01_w17-team-7_project2_data_analysis_by_MS.sas",
+  "source_blob_sha": "a5437ed949297fb8ff649927e49dbfc3147b9810",
+  "source_commit": "f8cf481298a7709ebfcfa06e6a2d79f2aa3e8869",
+  "notes": "PROC SGPLOT scatter of PTS vs MP, grouped by Player, producing an SVG/PNG chart. Data-prep steps inlined with mock data (see t001); the SGPLOT block is copied unmodified from the original file."
+}
